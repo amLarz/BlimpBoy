@@ -1,3 +1,9 @@
 numpy
+# webcam
 opencv-python
+
+# ML
 tensorflow
+
+# pretrained models
+ultralytics
